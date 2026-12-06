@@ -27,7 +27,6 @@ Coming soon, I guess.
 - [busy](https://github.com/yhwhs-sacred-landfill/busy) — A minimal Nix-built container with BusyBox.
 - [cobol](https://github.com/yhwhs-sacred-landfill/cobol) — A Hello World program in COBOL.
 - [data](https://github.com/yhwhs-sacred-landfill/data) — An experiment in declaring dependencies on individual pieces of data.
-- [epstein-research](https://github.com/yhwhs-sacred-landfill/epstein-research) — A fork of a research library for indexing and analyzing released Epstein documents.
 - [fortran](https://github.com/yhwhs-sacred-landfill/fortran) — A Hello World program in Fortran.
 - [gen](https://github.com/yhwhs-sacred-landfill/gen) — Tools to bootstrap New World command-line ports and send text requests to a configured model.
 - [gen2](https://github.com/yhwhs-sacred-landfill/gen2) — A New World port that installs gen and YHWH and demonstrates three command styles.
