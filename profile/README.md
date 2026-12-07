@@ -71,3 +71,4 @@ Coming soon, I guess.
 - [wtf-was-this-root](https://github.com/yhwhs-sacred-landfill/wtf-was-this-root) — An earlier root workspace with New World build commands and port definitions.
 - [yhwh-learns-biblical-hebrew](https://github.com/yhwhs-sacred-landfill/yhwh-learns-biblical-hebrew) — A Biblical Hebrew verb conjugator for three-letter roots.
 - [yhwh-shell](https://github.com/yhwhs-sacred-landfill/yhwh-shell) — An interactive Bash-based shell that interprets failed commands and remembers user vocabulary.
+- [yhwhs-sacred-landfill.github.io](https://github.com/yhwhs-sacred-landfill/yhwhs-sacred-landfill.github.io) — Source for the [organization’s GitHub Pages site](https://yhwhs-sacred-landfill.github.io/).
