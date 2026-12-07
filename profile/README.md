@@ -33,6 +33,7 @@ Coming soon, I guess.
 - [grep2](https://github.com/yhwhs-sacred-landfill/grep2) — A grep-inspired Python library for extracting information from text.
 - [hello-corporation](https://github.com/yhwhs-sacred-landfill/hello-corporation) — A fictional software company whose products are all Hello World programs.
 - [hellos](https://github.com/yhwhs-sacred-landfill/hellos) — Minimal command-line programs and libraries in C, Python, and shell.
+- [human-says-nonsense](https://github.com/yhwhs-sacred-landfill/human-says-nonsense) — Archived Humans, Science, Nature reader and dictionary, with website, PDF, and ebook builds.
 - [ix](https://github.com/yhwhs-sacred-landfill/ix) — Sinai, a small Linux root filesystem with builds for chroot, QEMU, and live CD.
 - [kernel-and-init](https://github.com/yhwhs-sacred-landfill/kernel-and-init) — A bootable two-file Linux system with a kernel and an init program.
 - [LD](https://github.com/yhwhs-sacred-landfill/LD) — A launcher for programs written in prose and for native scripts.
@@ -54,6 +55,7 @@ Coming soon, I guess.
 - [root](https://github.com/yhwhs-sacred-landfill/root) — A minimal New World chroot with shell commands and optional ports.
 - [scheme](https://github.com/yhwhs-sacred-landfill/scheme) — A Hello World program in Scheme.
 - [shower-shoes](https://github.com/yhwhs-sacred-landfill/shower-shoes) — Reference implementations of children’s songs, starting with Bingo.
+- [super-human-nonsense](https://github.com/yhwhs-sacred-landfill/super-human-nonsense) — Archived six-room offline reader, searchable dictionary, and former Root Enterprise directory.
 - [tmstr](https://github.com/yhwhs-sacred-landfill/tmstr) — A fork of timestring for parsing human-readable time strings.
 - [toy](https://github.com/yhwhs-sacred-landfill/toy) — A minimal container with Toybox.
 - [vscode](https://github.com/yhwhs-sacred-landfill/vscode) — Visual Studio Code settings and key bindings.
