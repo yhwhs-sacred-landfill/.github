@@ -100,6 +100,7 @@ Because even if your name is a bit jealous,[^4] that doesn't mean it doesn't des
 
 # Repositories
 
+- [alpha-omega](https://github.com/yhwhs-sacred-landfill/alpha-omega) — Alpha Omega, a linked reading edition about words and meaning, with a dictionary and shared edition builder.
 - [assure](https://github.com/yhwhs-sacred-landfill/assure) — Python assertion helpers for bytes, streams, and vectors.
 - [bash](https://github.com/yhwhs-sacred-landfill/bash) — A GNU Bash source tree used for work on an upstream bug.
 - [bash-bug](https://github.com/yhwhs-sacred-landfill/bash-bug) — Notes and debugging materials for a GNU Bash bug.
@@ -113,6 +114,7 @@ Because even if your name is a bit jealous,[^4] that doesn't mean it doesn't des
 - [grep2](https://github.com/yhwhs-sacred-landfill/grep2) — A grep-inspired Python library for extracting information from text.
 - [hello-corporation](https://github.com/yhwhs-sacred-landfill/hello-corporation) — A fictional software company whose products are all Hello World programs.
 - [hellos](https://github.com/yhwhs-sacred-landfill/hellos) — Minimal command-line programs and libraries in C, Python, and shell.
+- [human-nature-slang](https://github.com/yhwhs-sacred-landfill/human-nature-slang) — A linked reader and dictionary of shell and AI slang, with web, print, and ebook editions.
 - [human-says-nonsense](https://github.com/yhwhs-sacred-landfill/human-says-nonsense) — Archived Humans, Science, Nature reader and dictionary, with website, PDF, and ebook builds.
 - [ix](https://github.com/yhwhs-sacred-landfill/ix) — Sinai, a small Linux root filesystem with builds for chroot, QEMU, and live CD.
 - [kernel-and-init](https://github.com/yhwhs-sacred-landfill/kernel-and-init) — A bootable two-file Linux system with a kernel and an init program.
@@ -120,10 +122,12 @@ Because even if your name is a bit jealous,[^4] that doesn't mean it doesn't des
 - [lisp](https://github.com/yhwhs-sacred-landfill/lisp) — A Hello World program in Lisp.
 - [lord](https://github.com/yhwhs-sacred-landfill/lord) — An early implementation of New World commands for running Codex or Claude from the shell.
 - [man](https://github.com/yhwhs-sacred-landfill/man) — The first Root Enterprise manual and its installable man pages.
+- [new-human-school](https://github.com/yhwhs-sacred-landfill/new-human-school) — A children’s reader with hands-on lessons in counting, language, observation, and cooperation.
 - [nix-on-droid](https://github.com/yhwhs-sacred-landfill/nix-on-droid) — Nix-on-Droid configuration and package selection.
 - [noelf](https://github.com/yhwhs-sacred-landfill/noelf) — A Nix overlay for raw machine-code binaries with dependencies.
 - [noelf-2](https://github.com/yhwhs-sacred-landfill/noelf-2) — A minimal dynamic loader for raw binaries.
 - [nsh](https://github.com/yhwhs-sacred-landfill/nsh) — New World shells for POSIX shell, Python, and line-oriented commands.
+- [nsh-book](https://github.com/yhwhs-sacred-landfill/nsh-book) — NSHhнη, the linked YHWH app and shell guide, with dictionary, web, print, and ebook editions.
 - [o](https://github.com/yhwhs-sacred-landfill/o) — A small text experiment pairing letterforms and symbols.
 - [obsidian-to-book](https://github.com/yhwhs-sacred-landfill/obsidian-to-book) — Tools for turning an Obsidian vault into a book draft and PDF.
 - [ordinal](https://github.com/yhwhs-sacred-landfill/ordinal) — Lean experiments in ordinals and transfinite recursion.
@@ -136,7 +140,9 @@ Because even if your name is a bit jealous,[^4] that doesn't mean it doesn't des
 - [radicalize](https://github.com/yhwhs-sacred-landfill/radicalize) — A tool and data for splitting Chinese characters into radicals.
 - [root](https://github.com/yhwhs-sacred-landfill/root) — A minimal New World chroot with shell commands and optional ports.
 - [scheme](https://github.com/yhwhs-sacred-landfill/scheme) — A Hello World program in Scheme.
+- [seneh-nahas-hasen](https://github.com/yhwhs-sacred-landfill/seneh-nahas-hasen) — A reading edition about biblical Hebrew words for the burning bush, serpent, and ivory.
 - [shower-shoes](https://github.com/yhwhs-sacred-landfill/shower-shoes) — Reference implementations of children’s songs, starting with Bingo.
+- [standard-human-nature](https://github.com/yhwhs-sacred-landfill/standard-human-nature) — A reading edition on human behavior, learning, and social life written with a controlled vocabulary.
 - [super-human-nonsense](https://github.com/yhwhs-sacred-landfill/super-human-nonsense) — Archived six-room offline reader, searchable dictionary, and former Root Enterprise directory.
 - [texs](https://github.com/yhwhs-sacred-landfill/texs) — TeX, LaTeX, and LuaLaTeX exercises for book typesetting.
 - [the-radicals](https://github.com/yhwhs-sacred-landfill/the-radicals) — A course in 1,000 Jōyō kanji and traditional hanzi with written-form mnemonics.
