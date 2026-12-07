@@ -20,7 +20,6 @@ Coming soon, I guess.
 
 # Repositories
 
-- [.github](https://github.com/yhwhs-sacred-landfill/.github) — The public organization profile and its artwork.
 - [assure](https://github.com/yhwhs-sacred-landfill/assure) — Python assertion helpers for bytes, streams, and vectors.
 - [bash](https://github.com/yhwhs-sacred-landfill/bash) — A GNU Bash source tree used for work on an upstream bug.
 - [bash-bug](https://github.com/yhwhs-sacred-landfill/bash-bug) — Notes and debugging materials for a GNU Bash bug.
