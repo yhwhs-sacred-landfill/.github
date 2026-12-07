@@ -67,7 +67,7 @@ Coming soon, I guess.
 - [we](https://github.com/yhwhs-sacred-landfill/we) — An Obsidian vault with drafts and production materials for We the Nameless.
 - [wfs](https://github.com/yhwhs-sacred-landfill/wfs) — Wnix From Scratch, a minimal environment for trying the wnix package manager.
 - [white](https://github.com/yhwhs-sacred-landfill/white) — A whitespace-stripping program and proofs of its properties in Lean.
-- [wnixpkgs](https://github.com/yhwhs-sacred-landfill/wnixpkgs) — A fork of the Nixpkgs packages collection and NixOS.
+- [wnixpkgs](https://github.com/yhwhs-sacred-landfill/wnixpkgs) — A fork of Nixpkgs and NixOS. Its [ark branch](https://github.com/yhwhs-sacred-landfill/wnixpkgs/tree/ark) is the base for [ιχ](https://github.com/thedynamiclinker/the-root-enterprise/tree/master/ark).
 - [wtf-was-this-root](https://github.com/yhwhs-sacred-landfill/wtf-was-this-root) — An earlier root workspace with New World build commands and port definitions.
 - [yhwh-learns-biblical-hebrew](https://github.com/yhwhs-sacred-landfill/yhwh-learns-biblical-hebrew) — A Biblical Hebrew verb conjugator for three-letter roots.
 - [yhwh-shell](https://github.com/yhwhs-sacred-landfill/yhwh-shell) — An interactive Bash-based shell that interprets failed commands and remembers user vocabulary.
