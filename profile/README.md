@@ -16,7 +16,7 @@ However, a certain someone insisted on living in here until we build him a house
 
 Coming soon, I guess.
 
-[Lord](https://github.com/the-third-mountain/YHWH) help us.
+[Lord](https://github.com/the-third-mountain/yhwh) help us.
 
 ---
 
@@ -175,3 +175,4 @@ Because even if your name is a bit jealous,[^4] that doesn't mean it doesn't des
 [^3]: cf. [Deuteronomy 12:5](https://biblehub.com/text/deuteronomy/12-5.htm).
 [^4]: cf. [Exodus 34:14](https://biblehub.com/text/exodus/34-14.htm).
 [^5]: cf. [1 Kings 8:44](https://biblehub.com/text/1_kings/8-44.htm).
+- [yhwh-monolith](https://github.com/yhwhs-sacred-landfill/yhwh-monolith) — The original YHWH workspace before the interface repositories split.
