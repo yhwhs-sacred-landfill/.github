@@ -100,6 +100,7 @@ Because even if your name is a bit jealous,[^4] that doesn't mean it doesn't des
 
 # Repositories
 
+- [.github](https://github.com/yhwhs-sacred-landfill/.github) — The public organization profile and repository catalog.
 - [alpha-omega](https://github.com/yhwhs-sacred-landfill/alpha-omega) — Alpha Omega, a linked reading edition about words and meaning, with a dictionary and shared edition builder.
 - [assure](https://github.com/yhwhs-sacred-landfill/assure) — Python assertion helpers for bytes, streams, and vectors.
 - [bash](https://github.com/yhwhs-sacred-landfill/bash) — A GNU Bash source tree used for work on an upstream bug.
@@ -156,6 +157,8 @@ Because even if your name is a bit jealous,[^4] that doesn't mean it doesn't des
 - [wtf-was-this-root](https://github.com/yhwhs-sacred-landfill/wtf-was-this-root) — An earlier root workspace with New World build commands and port definitions.
 - [yhwh-learns-biblical-hebrew](https://github.com/yhwhs-sacred-landfill/yhwh-learns-biblical-hebrew) — A Biblical Hebrew verb conjugator for three-letter roots.
 - [yhwh-shell](https://github.com/yhwhs-sacred-landfill/yhwh-shell) — An interactive Bash-based shell that interprets failed commands and remembers user vocabulary.
+- [yhwh-monolith](https://github.com/yhwhs-sacred-landfill/yhwh-monolith) — The original YHWH workspace before the interface repositories split.
+- [yhwhs-sacred-landfill.github.io](https://github.com/yhwhs-sacred-landfill/yhwhs-sacred-landfill.github.io) — Source for the [organization website](https://yhwhs-sacred-landfill.github.io/).
 
 [logos-github]: https://github.com/logos-demos
 [logos-site]: https://logos-demos.github.io/
@@ -175,4 +178,3 @@ Because even if your name is a bit jealous,[^4] that doesn't mean it doesn't des
 [^3]: cf. [Deuteronomy 12:5](https://biblehub.com/text/deuteronomy/12-5.htm).
 [^4]: cf. [Exodus 34:14](https://biblehub.com/text/exodus/34-14.htm).
 [^5]: cf. [1 Kings 8:44](https://biblehub.com/text/1_kings/8-44.htm).
-- [yhwh-monolith](https://github.com/yhwhs-sacred-landfill/yhwh-monolith) — The original YHWH workspace before the interface repositories split.
