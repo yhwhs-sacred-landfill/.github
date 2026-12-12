@@ -16,7 +16,7 @@ However, a certain someone insisted on living in here until we build him a house
 
 Coming soon, I guess.
 
-[Lord](https://github.com/the-third-mountain/yhwh) help us.
+[Lord](https://github.com/new-human-shell/yhwh) help us.
 
 ---
 
@@ -56,21 +56,23 @@ So, uh, here.
 
 ## Organizations of the Root Enterprise
 
+[The Dynamic Linker](https://github.com/thedynamiclinker) · [The Book of Us](https://github.com/the-book-of-us)
+
 <div align="center">
 
 ### Books
 
 | For the people | And the kids |
 | :---: | :---: |
-| [<img src="https://avatars.githubusercontent.com/u/360825479?s=256&amp;v=4" width="68" height="68" alt="Logos Demos">][logos-github]<br>**[Logos Demos][logos-github]**<br>[Website][logos-site] | [<img src="https://avatars.githubusercontent.com/u/364675326?s=256&amp;v=4" width="68" height="68" alt="Shower Shoes">][shoes-github]<br>**[Shower Shoes][shoes-github]**<br>[Website][shoes-site] |
+| [<img src="https://avatars.githubusercontent.com/u/360825479?s=256&amp;v=4" width="68" height="68" alt="The Book of We">][logos-github]<br>**[The Book of We][logos-github]**<br>[Website][logos-site] | [<img src="https://avatars.githubusercontent.com/u/364675326?s=256&amp;v=4" width="68" height="68" alt="New Human School">][shoes-github]<br>**[New Human School][shoes-github]**<br>[Website][shoes-site] |
 | **Some are old** | **Some are new** |
-| [<img src="https://avatars.githubusercontent.com/u/364656647?s=256&amp;v=4" width="68" height="68" alt="The Old Books">][old-books-github]<br>**[The Old Books][old-books-github]**<br>[Website][old-books-site] | [<img src="https://raw.githubusercontent.com/logos-demos/we-the-nameless/master/pub/20261018-genesis-kdp-ebook/cover.jpg" width="45" height="68" alt="Cover of We the Nameless, Genesis">][first-book]<br>**[The First Book][first-book]**<br>[Amazon][first-book] |
+| [<img src="https://avatars.githubusercontent.com/u/364656647?s=256&amp;v=4" width="68" height="68" alt="Old World Books">][old-books-github]<br>**[Old World Books][old-books-github]**<br>[Website][old-books-site] | [<img src="https://raw.githubusercontent.com/the-book-of-we/we-the-nameless/master/pub/20261018-genesis-kdp-ebook/cover.jpg" width="45" height="68" alt="Cover of We the Nameless, Genesis">][first-book]<br>**[The First Book][first-book]**<br>[Amazon][first-book] |
 
 ### Code
 
 | There's moral code,<br>for moral guidance | And practical code,<br>for everyday life |
 | :---: | :---: |
-| [<img src="https://avatars.githubusercontent.com/u/225622687?s=256&amp;v=4" width="68" height="68" alt="Worse is Better">][worse-github]<br>**[Worse is Better][worse-github]**<br>[Website][worse-site] | [<img src="https://avatars.githubusercontent.com/u/360067922?s=256&amp;v=4" width="68" height="68" alt="The Third Mountain">][mountain-github]<br>**[The Third Mountain][mountain-github]**<br>[Website][mountain-site] |
+| [<img src="https://avatars.githubusercontent.com/u/225622687?s=256&amp;v=4" width="68" height="68" alt="Old World Code">][worse-github]<br>**[Old World Code][worse-github]**<br>[Website][worse-site] | [<img src="https://avatars.githubusercontent.com/u/360067922?s=256&amp;v=4" width="68" height="68" alt="New Human Shell">][mountain-github]<br>**[New Human Shell][mountain-github]**<br>[Website][mountain-site] |
 
 </div>
 
@@ -156,21 +158,21 @@ Because even if your name is a bit jealous,[^4] that doesn't mean it doesn't des
 - [wnixpkgs](https://github.com/yhwhs-sacred-landfill/wnixpkgs) — A fork of the Nixpkgs packages collection and NixOS.
 - [wtf-was-this-root](https://github.com/yhwhs-sacred-landfill/wtf-was-this-root) — An earlier root workspace with New World build commands and port definitions.
 - [yhwh-learns-biblical-hebrew](https://github.com/yhwhs-sacred-landfill/yhwh-learns-biblical-hebrew) — A Biblical Hebrew verb conjugator for three-letter roots.
-- [yhwh-shell](https://github.com/yhwhs-sacred-landfill/yhwh-shell) — An interactive Bash-based shell that interprets failed commands and remembers user vocabulary.
 - [yhwh-monolith](https://github.com/yhwhs-sacred-landfill/yhwh-monolith) — The original YHWH workspace before the interface repositories split.
+- [yhwh-shell](https://github.com/yhwhs-sacred-landfill/yhwh-shell) — An interactive Bash-based shell that interprets failed commands and remembers user vocabulary.
 - [yhwhs-sacred-landfill.github.io](https://github.com/yhwhs-sacred-landfill/yhwhs-sacred-landfill.github.io) — Source for the [organization website](https://yhwhs-sacred-landfill.github.io/).
 
-[logos-github]: https://github.com/logos-demos
-[logos-site]: https://logos-demos.github.io/
-[shoes-github]: https://github.com/shower-shoes
-[shoes-site]: https://shower-shoes.github.io/
-[old-books-github]: https://github.com/the-old-books
-[old-books-site]: https://the-old-books.github.io/
+[logos-github]: https://github.com/the-book-of-we
+[logos-site]: https://the-book-of-we.org/
+[shoes-github]: https://github.com/new-human-school
+[shoes-site]: https://new-human-school.org/
+[old-books-github]: https://github.com/old-world-books
+[old-books-site]: https://old-world-books.org/
 [first-book]: https://www.amazon.com/dp/B0HNQ23QKT
-[worse-github]: https://github.com/worse-is-better
-[worse-site]: https://worse-is-better.github.io/
-[mountain-github]: https://github.com/the-third-mountain
-[mountain-site]: https://the-third-mountain.github.io/
+[worse-github]: https://github.com/old-world-code
+[worse-site]: https://old-world-code.org/
+[mountain-github]: https://github.com/new-human-shell
+[mountain-site]: https://new-human-shell.org/
 [landfill-github]: https://github.com/yhwhs-sacred-landfill
 
 [^1]: e.g., fingers, rods, poles, bones, bananas, cucumbers, seedlings, eggplants, chopsticks
