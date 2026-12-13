@@ -164,6 +164,8 @@ Because even if your name is a bit jealous,[^4] that doesn't mean it doesn't des
 - [white](https://github.com/yhwhs-sacred-landfill/white) — A whitespace-stripping program and proofs of its properties in Lean.
 - [wnixpkgs](https://github.com/yhwhs-sacred-landfill/wnixpkgs) — A fork of the Nixpkgs packages collection and NixOS.
 - [wtf-was-this-root](https://github.com/yhwhs-sacred-landfill/wtf-was-this-root) — An earlier root workspace with New World build commands and port definitions.
+- [yhwh-adam](https://github.com/yhwhs-sacred-landfill/yhwh-adam) — Androgen, an earlier YHWH app for Android.
+- [yhwh-eve](https://github.com/yhwhs-sacred-landfill/yhwh-eve) — Estrogen, an earlier YHWH app for iPhone and iPad.
 - [yhwh-learns-biblical-hebrew](https://github.com/yhwhs-sacred-landfill/yhwh-learns-biblical-hebrew) — A Biblical Hebrew verb conjugator for three-letter roots.
 - [yhwh-monolith](https://github.com/yhwhs-sacred-landfill/yhwh-monolith) — The original YHWH workspace before the interface repositories split.
 - [yhwh-shell](https://github.com/yhwhs-sacred-landfill/yhwh-shell) — An interactive Bash-based shell that interprets failed commands and remembers user vocabulary.
