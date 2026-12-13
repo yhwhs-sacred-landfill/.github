@@ -163,7 +163,6 @@ Because even if your name is a bit jealous,[^4] that doesn't mean it doesn't des
 - [wfs](https://github.com/yhwhs-sacred-landfill/wfs) — Wnix From Scratch, a minimal environment for trying the wnix package manager.
 - [white](https://github.com/yhwhs-sacred-landfill/white) — A whitespace-stripping program and proofs of its properties in Lean.
 - [wnix-python](https://github.com/yhwhs-sacred-landfill/wnix-python) — Python versions of Unix command-line tools, with embedding-based search and classification.
-- [wnixpkgs](https://github.com/yhwhs-sacred-landfill/wnixpkgs) — A fork of the Nixpkgs packages collection and NixOS.
 - [wtf-was-this-root](https://github.com/yhwhs-sacred-landfill/wtf-was-this-root) — An earlier root workspace with New World build commands and port definitions.
 - [yhwh-adam](https://github.com/yhwhs-sacred-landfill/yhwh-adam) — Androgen, an earlier YHWH app for Android.
 - [yhwh-eve](https://github.com/yhwhs-sacred-landfill/yhwh-eve) — Estrogen, an earlier YHWH app for iPhone and iPad.
