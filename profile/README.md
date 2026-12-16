@@ -1,6 +1,6 @@
 # YHWH's dumpster fire.
 
-<img src="./include/yhwhs-sacred-landfill.png" alt="A white flaming dumpster on a black background" width="240">
+<img src="https://thedynamiclinker.com/assets/organizations/yhwhs-sacred-landfill.png" alt="A white flaming dumpster on a black background" width="240">
 
 > And the dumpster burned with fire.
 >
@@ -64,15 +64,15 @@ So, uh, here.
 
 | For the people | And the kids |
 | :---: | :---: |
-| [<img src="https://avatars.githubusercontent.com/u/360825479?s=256&amp;v=4" width="68" height="68" alt="The Book of We">][logos-github]<br>**[The Book of We][logos-github]**<br>[Website][logos-site] | [<img src="https://avatars.githubusercontent.com/u/364675326?s=256&amp;v=4" width="68" height="68" alt="New Human School">][shoes-github]<br>**[New Human School][shoes-github]**<br>[Website][shoes-site] |
+| [<img src="https://thedynamiclinker.com/assets/organizations/the-book-of-we.png" width="68" height="68" alt="The Book of We">][logos-github]<br>**[The Book of We][logos-github]**<br>[Website][logos-site] | [<img src="https://thedynamiclinker.com/assets/organizations/new-human-school.png" width="68" height="68" alt="New Human School">][shoes-github]<br>**[New Human School][shoes-github]**<br>[Website][shoes-site] |
 | **Some are old** | **Some are new** |
-| [<img src="https://avatars.githubusercontent.com/u/364656647?s=256&amp;v=4" width="68" height="68" alt="Old World Books">][old-books-github]<br>**[Old World Books][old-books-github]**<br>[Website][old-books-site] | [<img src="https://raw.githubusercontent.com/the-book-of-we/we-the-nameless/master/pub/20261018-genesis-kdp-ebook/cover.jpg" width="45" height="68" alt="Cover of We the Nameless, Genesis">][first-book]<br>**[The First Book][first-book]**<br>[Amazon][first-book] |
+| [<img src="https://thedynamiclinker.com/assets/organizations/old-world-books.png" width="68" height="68" alt="Old World Books">][old-books-github]<br>**[Old World Books][old-books-github]**<br>[Website][old-books-site] | [<img src="https://the-book-of-we.org/_wtn/genesis-cover.jpg" width="45" height="68" alt="Cover of We the Nameless, Genesis">][first-book]<br>**[The First Book][first-book]**<br>[Amazon][first-book] |
 
 ### Code
 
 | There's moral code,<br>for moral guidance | And practical code,<br>for everyday life |
 | :---: | :---: |
-| [<img src="https://avatars.githubusercontent.com/u/225622687?s=256&amp;v=4" width="68" height="68" alt="Old World Code">][worse-github]<br>**[Old World Code][worse-github]**<br>[Website][worse-site] | [<img src="https://avatars.githubusercontent.com/u/360067922?s=256&amp;v=4" width="68" height="68" alt="New Human Shell">][mountain-github]<br>**[New Human Shell][mountain-github]**<br>[Website][mountain-site] |
+| [<img src="https://thedynamiclinker.com/assets/organizations/old-world-code.png" width="68" height="68" alt="Old World Code">][worse-github]<br>**[Old World Code][worse-github]**<br>[Website][worse-site] | [<img src="https://thedynamiclinker.com/assets/organizations/new-human-shell.png?v=mono-light" width="68" height="68" alt="New Human Shell">][mountain-github]<br>**[New Human Shell][mountain-github]**<br>[Website][mountain-site] |
 
 </div>
 
@@ -82,7 +82,7 @@ So, uh, here.
 
 We also work to provide code to the [homeless][landfill-github].
 
-[<img src="https://avatars.githubusercontent.com/u/364733594?s=256&amp;v=4" width="92" height="92" alt="YHWH’s Sacred Landfill">][landfill-github]
+[<img src="https://thedynamiclinker.com/assets/organizations/yhwhs-sacred-landfill.png" width="92" height="92" alt="YHWH’s Sacred Landfill">][landfill-github]
 
 After all, not everyone has a house for their name to dwell in.[^3]
 
@@ -165,7 +165,9 @@ Because even if your name is a bit jealous,[^4] that doesn't mean it doesn't des
 - [wnix-python](https://github.com/yhwhs-sacred-landfill/wnix-python) — Python versions of Unix command-line tools, with embedding-based search and classification.
 - [wtf-was-this-root](https://github.com/yhwhs-sacred-landfill/wtf-was-this-root) — An earlier root workspace with New World build commands and port definitions.
 - [yhwh-adam](https://github.com/yhwhs-sacred-landfill/yhwh-adam) — Androgen, an earlier YHWH app for Android.
+- [yhwh-benammon](https://github.com/yhwhs-sacred-landfill/yhwh-benammon) — An earlier Cinnamon fork that opened native applications in YHWH workspace tabs.
 - [yhwh-eve](https://github.com/yhwhs-sacred-landfill/yhwh-eve) — Estrogen, an earlier YHWH app for iPhone and iPad.
+- [yhwh-gtk](https://github.com/yhwhs-sacred-landfill/yhwh-gtk) — A standalone GTK 3 version of the YHWH workspace and shell.
 - [yhwh-learns-biblical-hebrew](https://github.com/yhwhs-sacred-landfill/yhwh-learns-biblical-hebrew) — A Biblical Hebrew verb conjugator for three-letter roots.
 - [yhwh-monolith](https://github.com/yhwhs-sacred-landfill/yhwh-monolith) — The original YHWH workspace before the interface repositories split.
 - [yhwh-shell](https://github.com/yhwhs-sacred-landfill/yhwh-shell) — An interactive Bash-based shell that interprets failed commands and remembers user vocabulary.
